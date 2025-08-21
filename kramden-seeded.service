@@ -1,0 +1,12 @@
+[Unit]
+Description=Run once after snapd.seeded finishes on a Kramden device
+After=cloud-init.target
+Wants=cloud-init.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/share/provider/seeded.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=graphical.target

@@ -9,3 +9,5 @@ provider-install-check usr/bin/
 kramden-repair usr/bin/
 kramden-owner-reset usr/bin/
 kramden.cfg etc/update-manager/release-upgrades.d/
+kramden-seeded.service etc/systemd/system/
+seeded.sh usr/share/provider/
