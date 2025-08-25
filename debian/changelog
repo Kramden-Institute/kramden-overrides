@@ -1,4 +1,4 @@
-kramden-overrides (0.5.8) UNRELEASED; urgency=medium
+kramden-overrides (0.5.8) noble; urgency=medium
 
   * Determine if system is fully seeded and all snaps installed and 
     poweroff. This systemd unit is disabled by default and enabled 
