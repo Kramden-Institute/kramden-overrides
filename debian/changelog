@@ -1,3 +1,9 @@
+kramden-overrides (0.5.9) resolute; urgency=medium
+
+  * Prepare for resolute
+
+ -- Ken VanDine <ken.vandine@canonical.com>  Mon, 30 Mar 2026 15:51:48 -0400
+
 kramden-overrides (0.5.8) noble; urgency=medium
 
   * Determine if system is fully seeded and all snaps installed and 
